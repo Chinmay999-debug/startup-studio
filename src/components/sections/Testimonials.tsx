@@ -30,7 +30,7 @@ const testimonials = [
 
 export function Testimonials() {
   const [i, setI] = useState(0);
-  const t = testimonials[i];
+  const t = testimonials[i] ?? testimonials[0]!;
 
   const go = (d: number) => setI((v) => (v + d + testimonials.length) % testimonials.length);
 
