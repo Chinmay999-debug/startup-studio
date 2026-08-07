@@ -57,7 +57,7 @@ export function Hero() {
           <FloatCard
             title="Deployed"
             value="12 projects live"
-            className="float-slow absolute -left-3 top-24 hidden md:block"
+            className="float-slow absolute -left-6 -top-6 hidden lg:block"
             accent="teal"
           />
           <FloatCard
